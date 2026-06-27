@@ -1,0 +1,22 @@
+# Web framework
+fastapi==0.111.0
+uvicorn[standard]==0.30.0
+
+# Telegram Bot
+python-telegram-bot==21.0
+
+# Database
+sqlalchemy==2.0.30
+
+# Validation & Settings
+pydantic==2.7.0
+pydantic-settings==2.2.0
+
+# HTTP client (async, for future exchange APIs)
+httpx==0.27.0
+
+# Scheduler (future: keep-alive, cleanup jobs)
+apscheduler==3.10.0
+
+# Dev / local env loading
+python-dotenv==1.0.0
